@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact and preorder | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="bakery.js" defer></script>
 </head>
 <body>
   <header>
@@ -24,9 +25,21 @@
     <address>North Star Bakery, 214 Maple Street, Orlando, FL</address>
     <p>Tuesday through Saturday, 7 a.m. to 3 p.m.
       Closed Sunday and Monday.</p>
+    <section class="planner" aria-labelledby="plan-title">
+      <h2 id="plan-title">Plan a cookie order</h2>
+      <p>Chocolate chip cookies come in packs of six for this estimate.</p>
+      <div class="choices">
+        <div><label for="guests">Guests (1–100)</label>
+          <input type="number" id="guests" min="1" max="100" value="6" required></div>
+        <div><label for="servings">Cookies per guest</label>
+          <select id="servings"><option>1</option><option>2</option><option>3</option></select></div>
+      </div>
+      <p id="estimate" role="status"></p>
+      <button id="use" type="button">Add to preorder</button>
+      <p id="memory" role="status"></p>
+    </section>
     <h2>Ask a question or request a pickup</h2>
-    <p>Fields marked required must be filled in. Please wait for
-      email confirmation before coming to collect an order.</p>
+    <p>Practice form only. Use sample details. No request is sent.</p>
     <form method="post">
       <fieldset>
         <legend>How can we reach you?</legend>
@@ -44,7 +57,7 @@
           <option value="order">Preorder</option>
           <option value="question">General question</option>
         </select>
-        <p><label for="date">Pickup date (for preorders)</label>
+        <p><label for="date">Pickup date (required for preorders)</label>
           <input id="date" name="pickup" type="date"></p>
         <label for="items">Items and quantities or question (required)</label>
         <textarea id="items" name="items" rows="4" required
@@ -53,7 +66,8 @@
           <textarea id="allergy" name="allergy" rows="2"
                     maxlength="300"></textarea></p>
       </fieldset>
-      <button type="submit">Send bakery request</button>
+      <button type="submit">Review request</button>
+      <p id="result" role="status"></p>
     </form>
   </main>
   <footer><p>North Star Bakery · Orlando, Florida</p></footer>

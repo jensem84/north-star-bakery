@@ -78,3 +78,16 @@ footer { background: var(--ink); color: var(--paper); text-align: center; }
   main { margin: 1.75rem auto; }
   .feature h1 { max-width: none; }
 }
+
+/* Cookie planner and inline form feedback */
+.planner { margin: 2rem 0; padding: 1.4rem; background: var(--wheat); border-radius: .8rem; }
+.planner h2, .planner p { margin: 0 0 .7rem; }
+.choices { display: flex; flex-wrap: wrap; gap: 1rem; }
+.choices div { flex: 1 1 14rem; min-width: 0; }
+.choices label { margin: 0; }
+.choices select, .choices input { height: 3rem; }
+#estimate { font: bold 1.45rem Georgia, serif; margin: 1.1rem 0; }
+#memory { margin: .8rem 0 0; font-size: .95rem; }
+.error, #result { color: var(--rust); font-weight: bold; display: block; }
+[aria-invalid="true"] { border: 2px solid var(--rust); }
+button:disabled { opacity: .65; cursor: default; }
