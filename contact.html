@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact and preorder | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">✦ North Star Bakery</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Menu</a></li>
+        <li><a href="about.html">Our bakery</a></li>
+        <li><a href="contact.html" aria-current="page">Contact &amp; preorder</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact and preorder</h1>
+    <h2>Visit us</h2>
+    <address>North Star Bakery, 214 Maple Street, Orlando, FL</address>
+    <p>Tuesday through Saturday, 7 a.m. to 3 p.m.
+      Closed Sunday and Monday.</p>
+    <h2>Ask a question or request a pickup</h2>
+    <p>Fields marked required must be filled in. Please wait for
+      email confirmation before coming to collect an order.</p>
+    <form method="post">
+      <fieldset>
+        <legend>How can we reach you?</legend>
+        <label for="name">Full name (required)</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="email">Email (required)</label>
+        <input id="email" name="email" type="email" required
+               autocomplete="email">
+      </fieldset>
+      <fieldset>
+        <legend>Your bakery request</legend>
+        <label for="kind">Request type (required)</label>
+        <select id="kind" name="kind" required>
+          <option value="">Choose a request</option>
+          <option value="order">Preorder</option>
+          <option value="question">General question</option>
+        </select>
+        <p><label for="date">Pickup date (for preorders)</label>
+          <input id="date" name="pickup" type="date"></p>
+        <label for="items">Items and quantities or question (required)</label>
+        <textarea id="items" name="items" rows="4" required
+                  maxlength="600"></textarea>
+        <p><label for="allergy">Allergy notes (optional)</label>
+          <textarea id="allergy" name="allergy" rows="2"
+                    maxlength="300"></textarea></p>
+      </fieldset>
+      <button type="submit">Send bakery request</button>
+    </form>
+  </main>
+  <footer><p>North Star Bakery · Orlando, Florida</p></footer>
+</body>
+</html>
